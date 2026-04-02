@@ -6,7 +6,7 @@ This project is a web-based application that calculates the CVSS score for a giv
 - The `Vector` class handles the CVSS vector string and the associated metrics. It is the backbone of the application's logic, providing methods to update and validate the vector string, compute equivalent classes, and derive metrics values.
 - The `CVSS40` class is responsible for calculating the CVSS v4.0 score. It interacts with an instance of the `Vector` class to derive the score and determine the severity level.
 
-The application is live and can be accessed at [CVSS v4.0 Calculator](https://redhatproductsecurity.github.io/cvss-v4-calculator/).
+The application is live and can be accessed at [CVSS v4.0 Calculator](https://wweibull.github.io/cvss-v4-calculator/).
 
 ## License
 This project is licensed under the BSD-2-Clause License. See the [LICENSE](./LICENSE) file for more information.
